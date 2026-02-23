@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+.container {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 25px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  align-items: center;
+}
+.flex {
+  display: flex;
+  justify-content: space-around;
+  /* align-items: center; */
+  margin-top: 20px;
+}
+.img img {
+  width: 380px;
+  height: 375px;
+  border-radius: 13px;
+}
+.text h6 {
+  color: rgb(19, 101, 196);
+}
+.text h1 {
+  font-size: 50px;
+  font-weight: 600;
+}
+.text {
+  margin-top: 50px;
+}
+.d-flex {
+  padding-top: 100px;
+}
+.flex-grow-1 h1 {
+  font-weight: 600;
+}
+.flex-grow-1 h6 {
+  font-weight: 600;
+}
+.text-great {
+  padding-top: 30px;
+  padding-left: 20px;
+  width: 520px;
+  height: 180px;
+  background-color: aliceblue;
+}
+.weblow-img img {
+  height: 200px;
+  width: 200px;
+  border-radius: 50%;
+}
+.weblow {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 60px;
+}
+.weblow-text h2 {
+  font-weight: 700;
+  font-size: 30px;
+}
+.weblow-text p {
+  color: rgba(72, 80, 87, 1);
+  line-height: 25px;
+}
+.request {
+  padding: 15px 30px;
+  background-color: rgba(23, 119, 229, 1);
+  font-family: sans-serif;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.download {
+  padding: 15px 30px;
+  font-family: sans-serif;
+  border: none;
+  border-radius: 5px;
+  font-weight: 600;
+}
+.education-liner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 30px;
+}
+.education-line {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 30px;
+}
+.education-line h2 {
+  color: rgba(23, 119, 229, 1);
+}
+.course {
+  margin-bottom: 50px;
+}
+.course h4 {
+  color: rgba(23, 119, 229, 1);
+  font-size: 13px;
+  padding-bottom: 15px;
+}
+.course h3 {
+  padding-bottom: 10px;
+  font-weight: 600;
+}
+.course p {
+  color: rgba(94, 105, 113, 1);
+  line-height: 25px;
+}
+.skill {
+  display: flex;
+  justify-content: space-around;
+}
+
+.education-linerr {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 30px;
+}
+.education-liner h2 {
+  color: rgb(233, 153, 63);
+}
+.courser h4 {
+  color: rgb(230, 140, 56);
+  font-size: 13px;
+  padding-bottom: 15px;
+}
+.courser h3 {
+  font-weight: 600;
+  padding-bottom: 15px;
+}
+.education-linerr h2 {
+  color: rgb(106, 204, 8);
+}
